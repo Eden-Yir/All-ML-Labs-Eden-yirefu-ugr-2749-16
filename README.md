@@ -18,3 +18,6 @@ https://github.com/Eden-Yir/ML-Lab4-Eden-Yirefu-Ugr-2749-16
 
 ### Assessment 5
 https://github.com/Eden-Yir/ML-Lab5-Eden-Yirefu-Ugr-2749-16
+
+### Assessment 6
+https://github.com/Eden-Yir/All-ML-Labs-Eden-yirefu-ugr-2749-16/tree/MLLAB6
